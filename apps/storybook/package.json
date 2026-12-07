@@ -19,10 +19,10 @@
     "@storybook/addon-docs": "^10.6.6",
     "@storybook/addon-themes": "^10.6.6",
     "@storybook/react-vite": "^10.6.6",
-    "@types/react": "^19.1.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.1.0",
-    "@vitejs/plugin-react": "^6.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
     "storybook": "^10.6.6",
-    "vite": "^8.3.7"
+    "vite": "^8.4.1"
   }
 }
