@@ -49,7 +49,7 @@ jobs:
       - run: pnpm install --frozen-lockfile
       # version: há changesets · publish: há versão local que não está no npm · none: nada a fazer
       - id: select-mode
-        uses: changesets/action/select-mode@v2.1.2
+        uses: changesets/action/select-mode@v2.2.0
 
   version:
     name: Versionar pacotes (PR)
@@ -72,7 +72,7 @@ jobs:
           package-manager-cache: false
       - run: pnpm install --frozen-lockfile
       - name: Abrir ou atualizar o PR "Versionar pacotes"
-        uses: changesets/action/version@v2.1.2
+        uses: changesets/action/version@v2.2.0
         with:
           script: pnpm version-packages
           commit-message: Versiona pacotes
@@ -109,7 +109,7 @@ jobs:
           echo "npm $(npm --version)"
       - run: pnpm install --frozen-lockfile
       - name: Publicar @orangesys/tokens e @orangesys/ui
-        uses: changesets/action/publish@v2.1.2
+        uses: changesets/action/publish@v2.2.0
         with:
           # gen + build dos pacotes + changeset publish (usa pnpm publish: aplica publishConfig e troca workspace:*)
           script: pnpm release
